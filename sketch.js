@@ -4,8 +4,24 @@ function setup() {
 
 function draw() {
     background(220);
-    fill("white");
-    rect(75,100,250,200);
-    fill("red");
-    circle(200,200,100);
+    // let x = 100;
+    // let y =200;
+    // let diameter = 50;
+    //circle(x,y,diameter) //circle(100,200,50);
+    // let x =100 + 200;
+    // circle(x,200,50);
+    // let x = 100
+    // circle(x,200,50);
+    // x = 400;
+    // circle(x,200,50);
+    // let x = 100;
+    // circle(x,200,50);
+    // x = x + 100;
+    // circle(x,200,50);
+    // x = x + 100;
+    // circle(x,200,50);
+    // x = x+ 100;
+    // circle(x,200,50);
+    // circle(mouseX,mouseY,50);
+    circle(width/2,height/2,50);
 }
